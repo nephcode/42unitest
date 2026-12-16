@@ -6,14 +6,17 @@
 /*   By: nephcohe <nepcohen@learner.42.tech>                /#/      /#/      */
 /*                                                         /#/____  |#| /|    */
 /*   Created: 2026/12/11 09:28:48 by nephcohe             |#######| |#|/#|    */
-/*   Updated: 2026/12/16 16:41:43 by nephcohe                   |#|  NEPH     */
+/*   Updated: 2026/12/16 16:49:24 by nephcohe                   |#|  NEPH     */
 /*                                                                            */
 /* ************************************************************************** */
 #include "get_next_line.h"
-#include "libftprinft.a"
 #include <fcntl.h>
+#include <stdlib.h>
+#include <unistd.h>
 
 // O_RDONLY .. Open ReadOnly
+//
+int			ft_printf(const char *format, ...);
 
 /* DISPLAY ****************************************************************** */
 static void	display(int fd)
